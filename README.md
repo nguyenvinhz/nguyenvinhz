@@ -14,7 +14,7 @@
 
 **Web Development**
 
-[![Web](https://skillicons.dev/icons?i=html,css,react,vite)](https://skillicons.dev)
+[![Web](https://skillicons.dev/icons?i=html,css,react)](https://skillicons.dev)
 
 **Databases & Tools**
 
