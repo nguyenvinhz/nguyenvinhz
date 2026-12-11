@@ -26,11 +26,4 @@
 | --- | --- | --- |
 | [Crave](https://github.com/nguyenvinhz/Servlet_Project_Crave) | An online food ordering and management system (team project). | Java Servlet, JSP, JPA, MySQL |
 | [Smart Sweeper](https://github.com/nguyenvinhz/smart-sweeper) | A Minesweeper application for visualizing and comparing AI algorithms. | Python, Pygame |
-| [VNOI Roadmap](https://github.com/nguyenvinhz/vnoi-roadmap) | A competitive programming learning roadmap with progress tracking. | React, Vite, Supabase |
 | [Financial Management](https://github.com/nguyenvinhz/financial_management) | A basic financial management application. | C++ |
-
-## GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nguyenvinhz&show_icons=true&theme=transparent&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nguyenvinhz&layout=compact&theme=transparent&hide_border=true)
